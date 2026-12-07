@@ -23,4 +23,4 @@ See `docs/AI_STUDIO_HANDOFF.md` for the full Stage 1 architecture, contracts, an
 
 ## Cloudflare edition
 
-Independent source snapshot of Project-civic-2; Grievance Bridge remains experimental alpha.
+Source snapshot: c75a42111ae060eb60ff5428b03deb7741ae6ff0. Grievance Bridge is experimental alpha.
